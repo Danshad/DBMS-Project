@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1048</width>
+    <height>621</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1051</width>
+      <height>631</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-repeat: no-repeat;
+background-image: url(UI Assets/medicine-7094412_1920.jpg);
+background-position: center;</string>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="HomePage">
+     <widget class="QLabel" name="titleLabel">
+      <property name="geometry">
+       <rect>
+        <x>270</x>
+        <y>30</y>
+        <width>521</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>30</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Welcome Patient</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Book_An_apt_btn">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>190</y>
+        <width>281</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Book An Appointment</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="GOTO_Billing">
+      <property name="geometry">
+       <rect>
+        <x>610</x>
+        <y>190</y>
+        <width>281</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>View Billing</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Logout_button">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>520</y>
+        <width>141</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+        <weight>50</weight>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="focusPolicy">
+       <enum>Qt::StrongFocus</enum>
+      </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Logout</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="ScheduleAppointment">
+     <widget class="QLabel" name="scheduleLabel">
+      <property name="geometry">
+       <rect>
+        <x>250</x>
+        <y>30</y>
+        <width>511</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>30</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Book An Appointment</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox">
+      <property name="geometry">
+       <rect>
+        <x>70</x>
+        <y>100</y>
+        <width>391</width>
+        <height>401</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>Choose Doctor</string>
+      </property>
+      <widget class="QComboBox" name="specialization_choice">
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>70</y>
+         <width>231</width>
+         <height>22</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QTableWidget" name="doctor_table_widget">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>200</y>
+         <width>371</width>
+         <height>181</height>
+        </rect>
+       </property>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New ColumnsaSA</string>
+        </property>
+       </column>
+      </widget>
+      <widget class="QLabel" name="label">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>70</y>
+         <width>101</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Specialization</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_2">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>101</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="Doc_partial_name">
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>30</y>
+         <width>231</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_3">
+       <property name="enabled">
+        <bool>false</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>110</y>
+         <width>131</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Medical Condition</string>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="comboBox_2">
+       <property name="enabled">
+        <bool>false</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>110</y>
+         <width>231</width>
+         <height>22</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_4">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>160</y>
+         <width>121</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Available Doctors</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="geometry">
+       <rect>
+        <x>480</x>
+        <y>100</y>
+        <width>491</width>
+        <height>331</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>Available Time Slots</string>
+      </property>
+      <widget class="QTableWidget" name="appointment_table_widget">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>40</y>
+         <width>431</width>
+         <height>271</height>
+        </rect>
+       </property>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>New Column</string>
+        </property>
+       </column>
+      </widget>
+     </widget>
+     <widget class="QPushButton" name="book_appointment_button">
+      <property name="geometry">
+       <rect>
+        <x>820</x>
+        <y>440</y>
+        <width>141</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Book </string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="appt_to_home">
+      <property name="geometry">
+       <rect>
+        <x>70</x>
+        <y>20</y>
+        <width>141</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>HomePage</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="AppointmentCentre">
+     <widget class="QLabel" name="appointmentCentreLabel">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>30</y>
+        <width>431</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>30</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Billing Centre</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="BillingTable">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>130</y>
+        <width>411</width>
+        <height>331</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/newPrefix/medicine-7094412_1920.jpg);</string>
+      </property>
+      <property name="rowCount">
+       <number>0</number>
+      </property>
+      <property name="columnCount">
+       <number>4</number>
+      </property>
+      <column>
+       <property name="text">
+        <string>Inv</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Serv</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>fee</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Stat</string>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="PayBill">
+      <property name="geometry">
+       <rect>
+        <x>640</x>
+        <y>270</y>
+        <width>231</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Pay Bill</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="Back_frm_bill">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>131</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>12</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1048</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="UI Assets/Medical BG.qrc"/>
+ </resources>
+ <connections/>
+</ui>

@@ -1,0 +1,2365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1065</width>
+    <height>744</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1041</width>
+      <height>711</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-repeat: no-repeat;
+background-image: url(UI Assets/medicine-7094412_1920.jpg);
+background-position: center;</string>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="page">
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>10</y>
+        <width>231</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Welcome Admin</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox">
+      <property name="geometry">
+       <rect>
+        <x>380</x>
+        <y>80</y>
+        <width>311</width>
+        <height>391</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>GroupBox</string>
+      </property>
+      <widget class="QPushButton" name="movetopatient">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>40</y>
+         <width>211</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Manage Patients</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="movetodoc">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>130</y>
+         <width>211</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Manage Doctors</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="movetostaff">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>220</y>
+         <width>211</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Manage Staff</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="movetodept">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>310</y>
+         <width>211</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Manage Departments</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_2">
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>10</y>
+        <width>231</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Manage Patients</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>70</y>
+        <width>501</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>Patients</string>
+      </property>
+      <widget class="QTableWidget" name="patientTable">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>30</y>
+         <width>451</width>
+         <height>411</height>
+        </rect>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_3">
+      <property name="geometry">
+       <rect>
+        <x>530</x>
+        <y>70</y>
+        <width>501</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>Details</string>
+      </property>
+      <widget class="QPushButton" name="patient_delete_btn">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>150</y>
+         <width>231</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>16</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Remove Patient</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="Goto_Update_Patient">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>220</y>
+         <width>231</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>16</pointsize>
+         <weight>50</weight>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Update patient</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QPushButton" name="patientback">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>20</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_3">
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>400</x>
+        <y>20</y>
+        <width>231</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Manage Doctors</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_4">
+      <property name="geometry">
+       <rect>
+        <x>520</x>
+        <y>90</y>
+        <width>501</width>
+        <height>441</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="title">
+       <string>Details</string>
+      </property>
+      <widget class="QPushButton" name="Updatedocsalary">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>120</y>
+         <width>101</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Set Pay</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="doctor_delete_btn">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>190</y>
+         <width>101</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Remove Doctor</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="new_salary_input">
+       <property name="geometry">
+        <rect>
+         <x>130</x>
+         <y>130</y>
+         <width>113</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="Goto_Update_Doctor">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>260</y>
+         <width>101</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Update Doctor</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_5">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>80</y>
+        <width>501</width>
+        <height>441</height>
+       </rect>
+      </property>
+      <property name="title">
+       <string>Doctors</string>
+      </property>
+      <widget class="QTableWidget" name="doctorTable">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>30</y>
+         <width>451</width>
+         <height>411</height>
+        </rect>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QPushButton" name="doctorback">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>20</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_4">
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>400</x>
+        <y>20</y>
+        <width>231</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Manage Staff</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_6">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>80</y>
+        <width>511</width>
+        <height>411</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="title">
+       <string>Staff</string>
+      </property>
+      <widget class="QTableWidget" name="staffTable">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>20</y>
+         <width>471</width>
+         <height>381</height>
+        </rect>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_7">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>90</y>
+        <width>381</width>
+        <height>181</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="title">
+       <string>Add staff</string>
+      </property>
+      <widget class="QLineEdit" name="staff_name_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>30</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="staff_role_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>60</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="staff_contact_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>90</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLabel" name="staff_name_inputlabel">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>47</width>
+         <height>13</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_7">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>60</y>
+         <width>47</width>
+         <height>13</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Role</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_8">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>90</y>
+         <width>47</width>
+         <height>13</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Contact</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="staff_dept_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>120</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_9">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>120</y>
+         <width>71</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Department</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="addstafftodb">
+       <property name="geometry">
+        <rect>
+         <x>280</x>
+         <y>70</y>
+         <width>91</width>
+         <height>23</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+
+/* Hover and Focused state of the QPushButton */
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Add Staff</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QPushButton" name="staff_delete_btn">
+      <property name="geometry">
+       <rect>
+        <x>550</x>
+        <y>330</y>
+        <width>191</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>12</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+
+/* Hover and Focused state of the QPushButton */
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Remove selected staff</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="staffback">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>20</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>12</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+
+/* Hover and Focused state of the QPushButton */
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_5">
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>370</x>
+        <y>10</y>
+        <width>301</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="text">
+       <string>Manage Departments</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_8">
+      <property name="geometry">
+       <rect>
+        <x>70</x>
+        <y>70</y>
+        <width>431</width>
+        <height>431</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="title">
+       <string>Departments</string>
+      </property>
+      <widget class="QTableWidget" name="departmentTable">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>30</y>
+         <width>381</width>
+         <height>371</height>
+        </rect>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_9">
+      <property name="geometry">
+       <rect>
+        <x>570</x>
+        <y>80</y>
+        <width>381</width>
+        <height>181</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);</string>
+      </property>
+      <property name="title">
+       <string>Add department</string>
+      </property>
+      <widget class="QLineEdit" name="dept_name_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>30</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="dept_rooms_input">
+       <property name="geometry">
+        <rect>
+         <x>100</x>
+         <y>80</y>
+         <width>161</width>
+         <height>20</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="dept_desc_input">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>130</y>
+         <width>191</width>
+         <height>41</height>
+        </rect>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_10">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>47</width>
+         <height>13</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_11">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>80</y>
+         <width>47</width>
+         <height>13</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Rooms</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_12">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>130</y>
+         <width>141</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Department Description</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="adddepttodb">
+       <property name="geometry">
+        <rect>
+         <x>280</x>
+         <y>70</y>
+         <width>91</width>
+         <height>23</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Add Department</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QPushButton" name="deptback">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>20</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_6">
+     <widget class="QLabel" name="Title">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>0</y>
+        <width>291</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"> color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */</string>
+      </property>
+      <property name="text">
+       <string>Update Patient</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QFrame" name="frame_2">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>40</y>
+        <width>991</width>
+        <height>671</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 8px;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="label_34">
+       <property name="geometry">
+        <rect>
+         <x>350</x>
+         <y>0</y>
+         <width>311</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Patient Registration</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_contact_email_input_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>300</y>
+         <width>231</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter your email</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_password_input_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>470</y>
+         <width>351</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Password</enum>
+       </property>
+       <property name="placeholderText">
+        <string>🔒 •••••••••••••</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_35">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>250</y>
+         <width>121</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+selection-background-color: rgb(148, 255, 66);
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Email</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_36">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>420</y>
+         <width>151</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Password</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="update_patient_button_3">
+       <property name="geometry">
+        <rect>
+         <x>570</x>
+         <y>570</y>
+         <width>251</width>
+         <height>71</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>20</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Update</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_37">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>90</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>First Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="p_midName_3">
+       <property name="geometry">
+        <rect>
+         <x>410</x>
+         <y>70</y>
+         <width>231</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter Middle Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="p_lastName_3">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>70</y>
+         <width>201</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter your name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="p_firstName_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>70</y>
+         <width>201</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Enter your name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_38">
+       <property name="geometry">
+        <rect>
+         <x>410</x>
+         <y>90</y>
+         <width>81</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Middle Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_39">
+       <property name="geometry">
+        <rect>
+         <x>730</x>
+         <y>100</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Last Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="dateLabel_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>160</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Birth Date</string>
+       </property>
+      </widget>
+      <widget class="QDateEdit" name="birthDate_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>190</y>
+         <width>201</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(0,0,0);
+font: 75 13pt &quot;Helvetica Neue&quot;;
+background:#EAEAEA;
+font-weight: 400;</string>
+       </property>
+       <property name="wrapping">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_40">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>350</y>
+         <width>71</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>UserName</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_username_input_3">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>390</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="placeholderText">
+        <string>enter a unique user name</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="Patient_Back_Button_3">
+       <property name="geometry">
+        <rect>
+         <x>190</x>
+         <y>570</y>
+         <width>251</width>
+         <height>71</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>20</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Back</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="successLabel_3">
+       <property name="geometry">
+        <rect>
+         <x>370</x>
+         <y>40</y>
+         <width>291</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+color: rgb(55, 224, 83);</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_41">
+       <property name="geometry">
+        <rect>
+         <x>430</x>
+         <y>250</y>
+         <width>111</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Contact  Number</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_contact_phone_input_3">
+       <property name="geometry">
+        <rect>
+         <x>430</x>
+         <y>300</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Enter your number</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_42">
+       <property name="geometry">
+        <rect>
+         <x>410</x>
+         <y>150</y>
+         <width>121</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Age</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_age_input_3">
+       <property name="geometry">
+        <rect>
+         <x>410</x>
+         <y>190</y>
+         <width>231</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter your age</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_43">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>250</y>
+         <width>111</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Address</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_contact_address_input_3">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>300</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>enter your address</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_44">
+       <property name="geometry">
+        <rect>
+         <x>690</x>
+         <y>150</y>
+         <width>121</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Gender</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="patient_gender_input_3">
+       <property name="geometry">
+        <rect>
+         <x>690</x>
+         <y>190</y>
+         <width>231</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter your Gender</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_7">
+     <widget class="QLabel" name="Title_2">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>0</y>
+        <width>291</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"> color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */</string>
+      </property>
+      <property name="text">
+       <string>Update Doctor</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QFrame" name="frame_3">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>50</y>
+        <width>1001</width>
+        <height>661</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 8px;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="label_56">
+       <property name="geometry">
+        <rect>
+         <x>330</x>
+         <y>0</y>
+         <width>311</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>20</pointsize>
+         <weight>75</weight>
+         <italic>false</italic>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Doctor Registration</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_contact_email_input">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>300</y>
+         <width>231</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter your email</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_password_input">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>470</y>
+         <width>351</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Password</enum>
+       </property>
+       <property name="placeholderText">
+        <string>🔒 •••••••••••••</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_57">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>250</y>
+         <width>121</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Email</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_58">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>420</y>
+         <width>151</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Password</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="update_doctor_button">
+       <property name="geometry">
+        <rect>
+         <x>570</x>
+         <y>570</y>
+         <width>251</width>
+         <height>71</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>20</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Update</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_59">
+       <property name="geometry">
+        <rect>
+         <x>200</x>
+         <y>100</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>First Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="d_middleName">
+       <property name="geometry">
+        <rect>
+         <x>420</x>
+         <y>70</y>
+         <width>171</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter Middle Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="d_lastName">
+       <property name="geometry">
+        <rect>
+         <x>680</x>
+         <y>70</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string> Enter Last Name</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="d_firstName">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>70</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Enter your name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_60">
+       <property name="geometry">
+        <rect>
+         <x>470</x>
+         <y>100</y>
+         <width>81</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Middle Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_61">
+       <property name="geometry">
+        <rect>
+         <x>720</x>
+         <y>100</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Last Name</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="dateLabel_5">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>140</y>
+         <width>71</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Birth Date</string>
+       </property>
+      </widget>
+      <widget class="QDateEdit" name="doctor_birthdate">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>190</y>
+         <width>201</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: rgb(0,0,0);
+font: 75 13pt &quot;Helvetica Neue&quot;;
+background:#EAEAEA;
+font-weight: 400;</string>
+       </property>
+       <property name="wrapping">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_62">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>350</y>
+         <width>61</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>UserName</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_username_input">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>390</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="placeholderText">
+        <string>enter a unique user name</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="Doctor_Back_Button">
+       <property name="geometry">
+        <rect>
+         <x>200</x>
+         <y>570</y>
+         <width>251</width>
+         <height>71</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>20</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Default (initial) state of the QPushButton */
+QPushButton {
+    color: rgb(157, 255, 231);  /* Default text color */
+    border-bottom-color: rgb(160, 162, 255); /* Default border color */
+    selection-background-color: rgb(101, 170, 255); /* Default selection background */
+    selection-color: rgb(138, 144, 255); /* Default selection color */
+}
+QPushButton:hover,
+QPushButton:focus {
+    color: rgb(255, 255, 255);  /* Text color when hovered or focused */
+    background-color: #85E3D9;  /* Background color when hovered or focused */
+    border: 3px solid #85E3D9;  /* Border when hovered or focused */
+}</string>
+       </property>
+       <property name="text">
+        <string>Back</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="successLabel_5">
+       <property name="geometry">
+        <rect>
+         <x>340</x>
+         <y>40</y>
+         <width>551</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+color: rgb(55, 224, 83);</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_63">
+       <property name="geometry">
+        <rect>
+         <x>430</x>
+         <y>250</y>
+         <width>111</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Contact  Number</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_contact_phone_input">
+       <property name="geometry">
+        <rect>
+         <x>430</x>
+         <y>300</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Contact Info</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_64">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>250</y>
+         <width>111</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Address</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_contact_address_input">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>300</y>
+         <width>210</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Address</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_65">
+       <property name="geometry">
+        <rect>
+         <x>590</x>
+         <y>420</y>
+         <width>121</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Consultation Fees</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_consultationfee">
+       <property name="geometry">
+        <rect>
+         <x>720</x>
+         <y>430</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Consulation Fees</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_66">
+       <property name="geometry">
+        <rect>
+         <x>590</x>
+         <y>370</y>
+         <width>121</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Specialization</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_specialization_input">
+       <property name="geometry">
+        <rect>
+         <x>720</x>
+         <y>380</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Specialization</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_67">
+       <property name="geometry">
+        <rect>
+         <x>590</x>
+         <y>470</y>
+         <width>121</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Helvetica Neue</family>
+         <pointsize>10</pointsize>
+         <weight>50</weight>
+         <italic>false</italic>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 75 10pt &quot;Helvetica Neue&quot;;
+font-weight: 400;
+color: rgb(255, 255, 255);</string>
+       </property>
+       <property name="text">
+        <string>Department</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="doctor_department_input">
+       <property name="geometry">
+        <rect>
+         <x>720</x>
+         <y>480</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background:#EAEAEA;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Department</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1065</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="UI Assets/Medical BG.qrc"/>
+ </resources>
+ <connections/>
+</ui>
